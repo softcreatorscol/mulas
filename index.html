@@ -227,24 +227,10 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
       <line id="dash" x1="0" y1="540" x2="4000" y2="540" stroke="#f2b705" stroke-width="5" stroke-dasharray="46 54" opacity=".8"/>
       <g id="posts" fill="#8d98a8"></g>
       <g id="truck">
-                <rect x="18" y="148" width="610" height="14" rx="3" fill="#33425a"/>
-        <rect x="0" y="66" width="640" height="10" rx="3" fill="#46597a"/>
-        <g fill="#46597a"><rect x="30" y="66" width="8" height="96"/><rect x="190" y="66" width="8" height="96"/><rect x="350" y="66" width="8" height="96"/><rect x="510" y="66" width="8" height="96"/><rect x="620" y="66" width="8" height="96"/></g>
-        <use href="#car" x="20" y="20" width="170" height="48" style="color:#f2ede4"/>
-        <use href="#car" x="200" y="20" width="170" height="48" style="color:#e0262f"/>
-        <use href="#car" x="380" y="20" width="170" height="48" style="color:#cfd6e0"/>
-        <use href="#car" x="40" y="102" width="170" height="48" style="color:#f2b705"/>
-        <use href="#car" x="230" y="102" width="170" height="48" style="color:#9fb3cf"/>
-        <use href="#car" x="420" y="102" width="170" height="48" style="color:#f2ede4"/>
-        <rect x="430" y="162" width="200" height="20" fill="#26324a"/>
-        <rect x="600" y="180" width="262" height="16" rx="4" fill="#1b2230"/>
-        <path d="M660 196V92Q660 80 672 80H760Q776 80 784 96L806 140H846Q862 140 862 156V196Z" fill="#e0262f"/>
-        <path d="M724 92H762Q770 92 774 100L792 136H724Z" fill="#a9c8f0" opacity=".9"/>
-        <rect x="660" y="152" width="202" height="5" fill="#f2ede4" opacity=".85"/>
-        <rect x="700" y="34" width="8" height="48" rx="3" fill="#c9d1dc"/>
-        <rect x="852" y="166" width="16" height="30" rx="3" fill="#c9d1dc"/>
-        <circle cx="858" cy="158" r="6" fill="#ffe9a8"/>
-        <g class="wh"><use href="#wheel" x="470" y="204"/><use href="#wheel" x="530" y="204"/><use href="#wheel" x="590" y="204"/><use href="#wheel" x="680" y="204"/><use href="#wheel" x="740" y="204"/><use href="#wheel" x="828" y="204"/></g>
+        <defs><filter id="mshadow" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="6"/></filter><clipPath id="rim0"><circle cx="690.9" cy="195.4" r="21.5"/></clipPath><clipPath id="rim1"><circle cx="457.2" cy="170.5" r="16.3"/></clipPath><clipPath id="rim2"><circle cx="67.9" cy="137.9" r="10.3"/></clipPath><clipPath id="rim3"><circle cx="98.0" cy="139.6" r="10.3"/></clipPath></defs>
+        <ellipse cx="455" cy="233" rx="430" ry="9" fill="#0b1220" opacity=".35" filter="url(#mshadow)"/>
+        <image id="mulaImg" href="img/mula-real.webp" x="0" y="-28" width="880" height="263.0" preserveAspectRatio="none"><title>Niñera de Cargoya cargada de carros</title></image>
+        <g clip-path="url(#rim0)"><use class="rimr" href="#mulaImg" data-cx="690.9" data-cy="195.4"/></g><g clip-path="url(#rim1)"><use class="rimr" href="#mulaImg" data-cx="457.2" data-cy="170.5"/></g><g clip-path="url(#rim2)"><use class="rimr" href="#mulaImg" data-cx="67.9" data-cy="137.9"/></g><g clip-path="url(#rim3)"><use class="rimr" href="#mulaImg" data-cx="98.0" data-cy="139.6"/></g>
       </g>
     </svg>
   </div>
@@ -684,7 +670,7 @@ $('#yr').textContent = new Date().getFullYear();
     const bump = Math.sin(p * 90) * 1.2;
     truck.setAttribute('transform', `translate(${x.toFixed(1)} ${(300 + bump).toFixed(1)})`);
     const ang = (x / 26) * 57.3;
-    truck.querySelectorAll('.wh use').forEach(u => { const cx = +u.getAttribute('x'), cy = +u.getAttribute('y'); u.setAttribute('transform', `rotate(${ang.toFixed(1)} ${cx} ${cy})`); });
+    truck.querySelectorAll('.rimr').forEach(u => { const cx = u.dataset.cx, cy = u.dataset.cy; u.setAttribute('transform', `rotate(${ang.toFixed(1)} ${cx} ${cy})`); });
     lyM.setAttribute('transform', `translate(${(-p * 500).toFixed(1)} 0)`);
     stars.setAttribute('transform', `translate(${(-p * 260).toFixed(1)} 0)`);
     lyH.setAttribute('transform', `translate(${(-p * 2000 * (W / 1600)).toFixed(1)} 0)`);
