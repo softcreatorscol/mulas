@@ -38,7 +38,7 @@ img{max-width:100%;display:block}
 a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--yel);outline-offset:4px}
 .anim .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .anim .rv.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.anim .rv{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*:not(.mrow),*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.anim .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -107,7 +107,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
 </div>
 
 <style>
-.hero{position:relative;min-height:100svh;display:grid;align-items:center;padding-top:110px;padding-bottom:120px;overflow:hidden;background:var(--bg)}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:center;padding-top:110px;padding-bottom:120px;overflow:hidden;background:var(--bg)}
 .hero .bgp{position:absolute;inset:0;background:url("img/ninera.jpg") 60% 50%/cover no-repeat;opacity:.38;transform:scale(1.08);animation:kb 22s ease-in-out infinite alternate}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(15,21,30,.86) 40%,rgba(15,21,30,.35) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(15,21,30,0) 30%)}
 @keyframes kb{to{transform:scale(1.16) translateX(-2%)}}
@@ -159,6 +159,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
 <style>
 .drive{position:relative;height:340vh;background:#bfe3f8;color:#0f151e}
 .drive .dstick{background:linear-gradient(180deg,#56aceb 0%,#9fd5f5 55%,#dff1fc 100%)}
+@media (max-width:700px){.drive .scene{margin-bottom:0}}
 .drive .lab{color:#c81e26}
 .drive .dcap h2{color:#0f151e}
 .drive .dcap em{color:#0f151e}
@@ -166,7 +167,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
 .drive .dmap .tr{background:rgba(15,21,30,.25)}
 .drive .dmap .tr i{background:#e0262f}
 .drive .dmap .tr b{background:#e0262f;box-shadow:0 0 0 6px rgba(224,38,47,.18)}
-.dstick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.dstick{position:-webkit-sticky;position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr)}
 .dhead{position:relative;z-index:2;padding:110px max(5vw,16px) 0;max-width:1280px;margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 40px;align-items:end}
 .dcap{position:relative;min-height:2.3em;font-size:clamp(30px,4.2vw,58px);line-height:1.08}
 .dcap h2{position:absolute;inset:0 auto auto 0;font-size:inherit;opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s}
@@ -178,7 +179,6 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
 .scene{width:100%;height:100%;display:block}
 .dstatic{display:none}
 @media (max-width:700px){.drive{height:280vh}.dstick{grid-template-rows:minmax(0,1fr) auto}.dhead{grid-template-columns:minmax(0,1fr);padding-top:96px;align-self:center}.dcap{min-height:3.4em}.dmap{padding-bottom:0}.scene{height:auto;aspect-ratio:900/600;margin-bottom:max(24px,6vh)}}
-@media (prefers-reduced-motion:reduce){.drive{height:auto}.dstick{position:relative;height:auto;min-height:0}.dcap h2{position:static;opacity:1;transform:none;font-size:clamp(26px,3vw,40px);margin-bottom:6px}.dcap{min-height:0}.scene{height:auto;aspect-ratio:1600/600}}
 .prog{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}
 .prog i{position:absolute;left:0;top:0;height:2px;width:0;background:linear-gradient(90deg,var(--red),var(--yel))}
 .prog svg{position:absolute;top:-11px;left:0;width:30px;height:14px;transform:translateX(-100%);color:var(--yel);opacity:0;transition:opacity .3s}
@@ -381,7 +381,7 @@ textarea{resize:vertical;min-height:70px}
 .ph span{position:absolute;left:14px;bottom:12px;color:#fff;font:400 14px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.7)}
 .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.55),rgba(0,0,0,0) 45%);pointer-events:none}
 .ph span{z-index:1}
-@media (prefers-reduced-motion:reduce){.marq{overflow-x:auto}.mrow{animation:none}}
+
 dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100%}
 dialog.lb::backdrop{background:rgba(5,8,14,.94)}
 .lbw{position:fixed;inset:0;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;padding:64px 16px 20px}
@@ -635,7 +635,7 @@ const pick = i => {
 };
 nodes.forEach(n => n.addEventListener('click', () => { clearInterval(auto); pick(+n.dataset.i); }));
 pick(0);
-if (!reduce) auto = setInterval(() => pick(oi + 1), 4500);
+auto = setInterval(() => pick(oi + 1), 4500);
 
 /* gallery marquee + lightbox */
 const G = [['g01','Lancha y camioneta en niñera'],['g02','Carros en niñera'],['g03','Moto en niñera'],['g04','Maquinaria amarilla en cama baja'],['g05','Excavadora'],['g06','Campero en grúa'],['g07','Clásico en grúa'],['g08','Viaje nocturno'],['g09','Niñera cargada'],['g10','Tractor en grúa'],['g11','Niñeras en carretera'],['g12','Deportivo en niñera']];
@@ -678,10 +678,10 @@ $('#yr').textContent = new Date().getFullYear();
   const tick = () => {
     const r = sec.getBoundingClientRect();
     const span = Math.max(1, r.height - innerHeight);
-    const p = reduce ? .45 : Math.min(1, Math.max(0, -r.top / span));
+    const p = Math.min(1, Math.max(0, -r.top / span));
     const e = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
     const x = -TL + e * (W - 20);
-    const bump = reduce ? 0 : Math.sin(p * 90) * 1.2;
+    const bump = Math.sin(p * 90) * 1.2;
     truck.setAttribute('transform', `translate(${x.toFixed(1)} ${(300 + bump).toFixed(1)})`);
     const ang = (x / 26) * 57.3;
     truck.querySelectorAll('.wh use').forEach(u => { const cx = +u.getAttribute('x'), cy = +u.getAttribute('y'); u.setAttribute('transform', `rotate(${ang.toFixed(1)} ${cx} ${cy})`); });
@@ -691,7 +691,7 @@ $('#yr').textContent = new Date().getFullYear();
     posts.setAttribute('transform', `translate(${(-(p * 3600) % 160).toFixed(1)} 0)`);
     dash.setAttribute('stroke-dashoffset', (p * 3000).toFixed(1));
     const k = p < .34 ? 0 : p < .67 ? 1 : 2;
-    if (!reduce) caps.forEach((c, j) => c.classList.toggle('on', j === k));
+    caps.forEach((c, j) => c.classList.toggle('on', j === k));
     dfill.style.width = `${p * 100}%`; ddot.style.left = `${p * 100}%`;
     const dp = Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight));
     pgl.style.width = `${dp * 100}%`; pgt.style.left = `${dp * 100}%`;
