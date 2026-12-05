@@ -65,11 +65,11 @@ a:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible,text
   <div class="in">
     <a class="brand" href="#inicio" aria-label="Cargoya, inicio"><img src="img/logo.webp" alt="" width="76" height="61"><span><b>Cargoya</b><small>Transporte de vehículos</small></span></a>
     <nav class="nav" aria-label="Secciones">
-      <a href="#transportamos">Qué llevamos</a>
+      <a href="#pasos">Cómo funciona</a>
       <a href="#servicios">Servicios</a>
       <a href="#trabajos">Trabajos</a>
-      <a href="#videos">Videos</a>
-      <a href="#cobertura">Cobertura</a>
+      <a href="#rutas">Rutas</a>
+      <a href="#consejos">Consejos</a>
       <a href="#ubicacion">Ubicación</a>
     </nav>
     <a class="btn red" href="https://wa.me/573157615310?text=Hola%20Cargoya%2C%20quiero%20cotizar%20un%20transporte" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span class="t">315 761 5310</span></a>
@@ -111,15 +111,62 @@ a:focus-visible,.btn:focus-visible,select:focus-visible,input:focus-visible,text
     </div>
   </div>
 </section>
+<style>
+.benef{background:#fff;border-bottom:1px solid var(--line);padding-top:clamp(22px,3vw,32px);padding-bottom:clamp(22px,3vw,32px)}
+.blist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.blist li{display:flex;align-items:center;gap:12px;font:700 19px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--az)}
+.blist svg{width:46px;height:46px;flex:none;padding:10px;border-radius:50%;background:var(--am);color:var(--az);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.blist li:nth-child(2) svg{background:var(--az2);color:#fff}
+.blist li:nth-child(3) svg{background:var(--rojo);color:#fff}
+.blist small{display:block;font:500 13px Barlow,sans-serif;text-transform:none;color:var(--mut)}
+@media (max-width:1000px){.blist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.blist{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band benef">
+  <div class="in">
+    <ul class="blist">
+      <li><svg viewBox="0 0 24 24"><path d="M12 2.5l8 3v6c0 5-3.4 8.8-8 10-4.6-1.2-8-5-8-10v-6Z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Seguro de transporte<small>Opcional</small></span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 21s6-5.4 6-10a6 6 0 0 0-12 0c0 4.6 6 10 6 10Z"/><circle cx="12" cy="11" r="2"/><path d="M4 4a11 11 0 0 1 3-2M20 4a11 11 0 0 0-3-2"/></svg><span>Monitoreo GPS<small>24 horas, 7 días</small></span></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Horario extendido<small>Atención para ti</small></span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M6 9.5V20h12V9.5M10 20v-5h4v5"/></svg><span>Puerta a puerta<small>Recogemos y entregamos</small></span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span>Precios bajos<small>Cotiza sin compromiso</small></span></li>
+    </ul>
+  </div>
+</section>
+<style>
+.pasos .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
+.pl{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:16px;counter-reset:p}
+.pl li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;counter-increment:p}
+.pl li::before{content:counter(p);width:64px;height:64px;border-radius:8px;background:var(--az);color:var(--am);display:grid;place-items:center;font:800 36px "Barlow Condensed",sans-serif}
+.pl li:nth-child(2)::before{background:var(--am);color:var(--az)}
+.pl li:nth-child(3)::before{background:var(--rojo);color:#fff}
+.pl h3{font-size:26px;font-weight:800;text-transform:uppercase}
+.pl p{margin:4px 0 0;color:var(--mut)}
+.pasos .ph{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:10px;box-shadow:0 18px 40px rgba(11,42,122,.18)}
+@media (max-width:860px){.pasos .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pasos" id="pasos">
+  <div class="in">
+    <div>
+      <h2 class="h2">Transporta tu vehículo <em>en 3 pasos</em></h2>
+      <ol class="pl">
+        <li><div><h3>Pide tu cotización</h3><p>Llena el formulario o escríbenos por WhatsApp y te enviamos el precio del viaje.</p></div></li>
+        <li><div><h3>Recogemos tu vehículo</h3><p>Lo recogemos en la puerta de tu casa. El conductor hace el inventario del vehículo y firmamos los documentos del transporte.</p></div></li>
+        <li><div><h3>Tu vehículo viaja seguro</h3><p>Viaja en niñera junto a otros vehículos, con monitoreo GPS las 24 horas, los 7 días de la semana.</p></div></li>
+      </ol>
+    </div>
+    <img class="ph" src="img/g09.jpg" alt="Niñera cargada con carros" loading="lazy">
+  </div>
+</section>
 
 <style>
 .quote{background:var(--soft)}
 .quote .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
-.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px;counter-reset:s}
-.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;counter-increment:s}
-.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--az);color:var(--am);display:grid;place-items:center;font:800 22px "Barlow Condensed",sans-serif}
-.steps b{display:block;font-size:17px;color:var(--az)}
-.steps span{color:var(--mut);font-size:15.5px}
+.callbox{margin-top:26px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--am);border-radius:8px;padding:18px 20px}
+.callbox span{display:block;color:var(--mut);font-weight:600}
+.callbox a{display:inline-flex;align-items:center;gap:10px;margin-top:4px;font:800 clamp(30px,3.4vw,40px) "Barlow Condensed",sans-serif;color:var(--az);text-decoration:none;white-space:nowrap}
+.callbox a svg{width:30px;height:30px;color:var(--rojo)}
+.callbox small{display:block;color:var(--mut);font-size:14px}
 form{background:#fff;border:1px solid var(--line);border-top:6px solid var(--rojo);border-radius:8px;padding:clamp(20px,3vw,30px);box-shadow:0 14px 36px rgba(11,42,122,.08)}
 label{display:block;font-weight:700;color:var(--az);margin:14px 0 6px;font-size:15px}
 .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
@@ -137,11 +184,7 @@ textarea{resize:vertical;min-height:84px}
     <div>
       <h2 class="h2">Cotiza <em>tu viaje</em></h2>
       <p class="sub">Llena los datos y el botón abre WhatsApp con tu solicitud lista para enviar.</p>
-      <ol class="steps">
-        <li><div><b>Nos cuentas qué vas a mover</b><span>Tipo de vehículo, si rueda o está varado, origen y destino.</span></div></li>
-        <li><div><b>Te damos el precio</b><span>Te respondemos por WhatsApp con la cotización y el equipo indicado.</span></div></li>
-        <li><div><b>Recogemos y entregamos</b><span>Cuadramos la fecha, recogemos el vehículo y lo llevamos a su destino.</span></div></li>
-      </ol>
+      <div class="callbox"><span>¿Prefieres hablar con nosotros?</span><a href="tel:+573157615310"><svg><use href="#phone"/></svg>315 761 5310</a><small>WhatsApp y llamadas</small></div>
     </div>
     <form id="fq" novalidate>
       <div class="row2">
@@ -161,28 +204,6 @@ textarea{resize:vertical;min-height:84px}
       <a class="btn red send" id="qgo" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Enviar por WhatsApp</a>
       <p class="to">Se enviará al WhatsApp 315 761 5310</p>
     </form>
-  </div>
-</section>
-
-<style>
-.what{background:var(--az);color:#fff}
-.what .h2{color:#fff}
-.what .h2 em{color:var(--am)}
-.what .sub{color:#cbd7fb}
-.wgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:34px 0 0;padding:0;list-style:none}
-.wgrid li{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:16px 18px;font:700 21px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
-.wgrid li svg{width:40px;height:40px;flex:none;stroke:var(--am);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.wgrid li.all{grid-column:span 2;background:var(--am);color:var(--az);border-color:var(--am)}
-.wgrid li.all svg{stroke:var(--az)}
-@media (max-width:960px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:380px){.wgrid{grid-template-columns:minmax(0,1fr)}.wgrid li.all{grid-column:auto}}
-@media (max-width:480px){.wgrid{gap:10px}.wgrid li{font-size:17.5px;padding:12px;gap:10px}.wgrid li svg{width:30px;height:30px}}
-</style>
-<section class="band what" id="transportamos">
-  <div class="in">
-    <h2 class="h2">¿Qué <em>transportamos?</em></h2>
-    <p class="sub">Carros varados, nuevos, usados, siniestrados, blindados, motos, lanchas, maquinaria amarilla y otros.</p>
-    <ul class="wgrid" id="wgrid"></ul>
   </div>
 </section>
 
@@ -274,24 +295,43 @@ video{width:100%;display:block;border-radius:8px;background:#000}
     </div>
   </div>
 </section>
+<style>
+.nos{background:var(--soft)}
+.nos .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.nos img{width:100%;max-width:420px;margin:0 auto;filter:drop-shadow(0 18px 30px rgba(11,42,122,.25))}
+@media (max-width:860px){.nos .in{grid-template-columns:minmax(0,1fr)}.nos img{max-width:300px;grid-row:1}}
+</style>
+<section class="band nos" id="nosotros">
+  <div class="in">
+    <div>
+      <h2 class="h2">Conoce <em>Cargoya</em></h2>
+      <p class="sub">Somos una empresa de transporte de vehículos en niñera por toda Colombia, con sede en Fontibón, Bogotá. En las fotos y videos de esta página puedes conocer nuestros camiones, nuestro equipo y la forma en que cuidamos cada vehículo en la carretera.</p>
+      <div class="acts">
+        <a class="btn red" href="https://wa.me/573157615310?text=Hola%20Cargoya%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Escríbenos</a>
+        <a class="btn" style="border-color:var(--az);color:var(--az)" href="#trabajos">Ver trabajos</a>
+      </div>
+    </div>
+    <img src="img/logo.webp" alt="Logo de Cargoya: transporte de vehículos a nivel nacional" loading="lazy">
+  </div>
+</section>
 
 <style>
 .cov .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
-.cov .logo{width:100%;max-width:460px;margin:0 auto;filter:drop-shadow(0 18px 30px rgba(11,42,122,.25))}
+.rphoto{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;box-shadow:0 18px 40px rgba(11,42,122,.18)}
 .big{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px}
 .big div{border-left:5px solid var(--am);padding:4px 0 4px 14px}
 .big div:nth-child(2){border-color:var(--az2)}
 .big div:nth-child(3){border-color:var(--rojo)}
 .big b{display:block;font:800 clamp(22px,2.3vw,30px)/1 "Barlow Condensed",sans-serif;color:var(--az);text-transform:uppercase}
 .big span{color:var(--mut);font-size:15px}
-@media (max-width:860px){.cov .in{grid-template-columns:minmax(0,1fr)}.cov .logo{max-width:340px;grid-row:1}}
+@media (max-width:860px){.cov .in{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:440px){.big{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band cov" id="cobertura">
+<section class="band cov" id="rutas">
   <div class="in">
     <div>
-      <h2 class="h2">Cobertura <em>en todo Colombia</em></h2>
-      <p class="sub">Todo Colombia: todos los pueblos, municipios y ciudades. Cuéntanos el origen y el destino, y te cotizamos el viaje.</p>
+      <h2 class="h2">Nuestras rutas <em>por Colombia</em></h2>
+      <p class="sub">Hacemos rutas a todo Colombia: ciudades, municipios y pueblos. Cuéntanos el origen y el destino, y te cotizamos el viaje.</p>
       <div class="big">
         <div><b>Ciudades</b></div>
         <div><b>Municipios</b></div>
@@ -299,7 +339,46 @@ video{width:100%;display:block;border-radius:8px;background:#000}
       </div>
       <div class="acts"><a class="btn red" href="#cotizar"><svg><use href="#route"/></svg>Cotizar mi ruta</a></div>
     </div>
-    <img class="logo" src="img/logo.webp" alt="Logo: transporte de vehículos a nivel nacional">
+    <img class="rphoto" src="img/g11.jpg" alt="Niñeras cargadas en carretera" loading="lazy">
+  </div>
+</section>
+<style>
+.cons .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:start}
+.art h3{font-size:26px;font-weight:800;text-transform:uppercase;margin-top:26px}
+.art p{color:var(--ink);margin:8px 0 0;max-width:62ch}
+.tbox{background:var(--az);color:#fff;border-radius:10px;padding:clamp(22px,3vw,32px);position:sticky;top:96px}
+.tbox h3{color:#fff;font-size:28px;font-weight:800;text-transform:uppercase}
+.tbox ol{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:14px;counter-reset:c}
+.tbox li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;counter-increment:c}
+.tbox li::before{content:counter(c);width:36px;height:36px;border-radius:50%;background:var(--am);color:var(--az);display:grid;place-items:center;font:800 19px "Barlow Condensed",sans-serif}
+.tbox b{display:block;font-size:16.5px}
+.tbox span{color:#cbd7fb;font-size:15px}
+@media (max-width:860px){.cons .in{grid-template-columns:minmax(0,1fr)}.tbox{position:static}}
+</style>
+<section class="band cons" id="consejos">
+  <div class="in">
+    <div class="art">
+      <h2 class="h2">Niñera de carros <em>en Colombia</em></h2>
+      <p class="sub">Lo que debes saber antes de enviar tu vehículo a otra ciudad.</p>
+      <h3>¿Cómo se transporta un vehículo?</h3>
+      <p>En Colombia los carros se mueven casi siempre en camiones con carrocerías especiales, llamados niñeras o nodrizas, que pueden llevar hasta nueve vehículos. Para trayectos cortos también se usan camiones más pequeños, con capacidad para unos cinco. El servicio puede ser puerta a puerta o de parqueadero a parqueadero.</p>
+      <h3>Antes de entregarlo</h3>
+      <p>Limpia el vehículo, saca todos tus objetos personales y pregunta si debes desconectar la batería. Tómale fotos por todos los lados: te sirven para comparar cómo lo entregaste y cómo lo recibes.</p>
+      <h3>Durante el viaje</h3>
+      <p>Confirma que el transporte tenga un seguro que cubra daños o accidentes en la carretera.</p>
+      <h3>Al recibirlo</h3>
+      <p>Revísalo con calma antes de firmar la entrega. Si notas algún daño o problema, avísale a la empresa de transporte de inmediato.</p>
+    </div>
+    <aside class="tbox">
+      <h3>Cómo escoger una empresa de transporte</h3>
+      <ol>
+        <li><div><b>Busca opiniones</b><span>Lee comentarios de otros clientes y fíjate si las quejas se repiten.</span></div></li>
+        <li><div><b>Pide recomendaciones</b><span>Pregunta a familiares, amigos o compañeros qué empresa usaron y cómo les fue.</span></div></li>
+        <li><div><b>Revisa su experiencia</b><span>Verifica que la empresa tenga trayectoria y los permisos para transportar vehículos.</span></div></li>
+        <li><div><b>Compara cotizaciones</b><span>Pide precio a varias empresas y revisa qué incluye: seguro, fecha de entrega y cobros adicionales.</span></div></li>
+        <li><div><b>Confirma el seguro</b><span>Asegúrate de que el viaje quede cubierto ante cualquier imprevisto.</span></div></li>
+      </ol>
+    </aside>
   </div>
 </section>
 
@@ -365,19 +444,6 @@ footer p{margin:4px 0 0}
 
 <script>
 {
-const IC = {
-  nuevo:'<path d="M5 17h14l-1.5-5.5A2 2 0 0 0 15.6 10H8.4a2 2 0 0 0-1.9 1.5Z"/><path d="M4 17v2M20 17v2"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/><path d="M12 3v3M9.5 4.5l1 1.5M14.5 4.5l-1 1.5"/>',
-  usado:'<path d="M5 16h14l-1.5-5.5A2 2 0 0 0 15.6 9H8.4a2 2 0 0 0-1.9 1.5Z"/><path d="M4 16v3M20 16v3"/><circle cx="8" cy="16" r="1.6"/><circle cx="16" cy="16" r="1.6"/>',
-  varado:'<path d="M5 15h14l-1.5-5.5A2 2 0 0 0 15.6 8H8.4a2 2 0 0 0-1.9 1.5Z"/><circle cx="8" cy="15" r="1.6"/><circle cx="16" cy="15" r="1.6"/><path d="M12 18l-2.5 3h5Z"/>',
-  siniestro:'<path d="M5 15h8l2-3 2 1 2-2v4"/><path d="M5 15l1.5-5.5A2 2 0 0 1 8.4 8H12"/><circle cx="8" cy="15" r="1.6"/><circle cx="16" cy="15" r="1.6"/><path d="M15 5l1 2 2-1-1 2 2 1"/>',
-  blindado:'<path d="M12 3l7 2.5v5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9v-5Z"/><path d="M9 12h6M9 9.5h6M9 14.5h6"/>',
-  moto:'<circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 16l4-6h4l4 6M14 10l-1-3h3"/>',
-  lancha:'<path d="M3 15h18l-3 4H6Z"/><path d="M8 15V9l6 6M12 9h3"/><path d="M3 21c2-1 4-1 6 0s4 1 6 0 4-1 6 0"/>',
-  maquina:'<rect x="3" y="14" width="12" height="5" rx="2.5"/><path d="M6 14v-4h5l2 4M13 11l4-5 4 3-2 3"/><circle cx="6" cy="16.5" r="1"/><circle cx="12" cy="16.5" r="1"/>',
-  todo:'<circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/><path d="M10 17h4M3 10h18M12 3v4"/>'
-};
-const W = [['nuevo','Carros nuevos'],['usado','Carros usados'],['varado','Varados'],['siniestro','Siniestrados'],['blindado','Blindados'],['moto','Motos'],['lancha','Lanchas'],['maquina','Maquinaria amarilla'],['todo','Y todo lo que tenga que llevarse sobre ruedas','all']];
-document.getElementById('wgrid').innerHTML = W.map(([k,t,c]) => `<li${c?` class="${c}"`:''}><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${t}</li>`).join('');
 
 const VEH = ['Carro o camioneta','Varios carros','Moto','Vehículo blindado','Lancha','Maquinaria amarilla','Otro'];
 const qv = document.getElementById('qv');
