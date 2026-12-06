@@ -100,7 +100,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
     <a href="#pasos">Cómo funciona</a>
     <a href="#cotizar">Cotizar</a>
     <a href="#trabajos">Trabajos</a>
-    <a href="#mapa">Rutas</a>
+    <a href="#mapa">Rutas</a><a href="#opiniones">Opiniones</a>
     <a href="#ubicacion">Contacto</a>
   </nav>
   <div class="mfoot"><span>Diagonal 16 # 96G-00, Fontibón, Bogotá</span><span>WhatsApp 315 761 5310</span></div>
@@ -501,6 +501,37 @@ footer .redes a{color:#3a3f48;border-color:rgba(15,21,30,.2)}
 </section>
 
 <style>
+.opi .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end}
+.nums{display:flex;gap:clamp(22px,4vw,56px);flex-wrap:wrap;margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.nums div{display:grid;gap:6px}
+.nums b{font:300 clamp(40px,5vw,64px)/1 Jost,sans-serif;color:var(--cream)}
+.nums b small{font-size:.5em;color:var(--red)}
+.nums span{color:var(--mut);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+.revs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:40px}
+.rev{margin:0;background:var(--panel);border-radius:20px;padding:26px 24px;display:grid;gap:16px;align-content:start}
+.rev .stars{display:flex;gap:3px;color:#f2a900}
+.rev .stars svg{width:18px;height:18px}
+.rev blockquote{margin:0;font-size:16.5px;line-height:1.6;color:var(--ink)}
+.rev figcaption{display:grid;gap:2px}
+.rev figcaption b{font-weight:500;color:var(--cream)}
+.rev figcaption span{font-size:13px;color:var(--mut)}
+@media (max-width:760px){.opi .head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band opi" id="opiniones">
+  <div class="in">
+    <div class="head rv">
+      <div>
+        <span class="lab">Lo que dicen nuestros clientes</span>
+        <h2 class="h2">Cumplidos, responsables <em>y de confianza.</em></h2>
+      </div>
+      <a class="link" href="https://maps.app.goo.gl/sCXQrMCk9orZWT1W7" target="_blank" rel="noopener">Ver todas en Google</a>
+    </div>
+    <div class="nums rv"><div><b>+10.000</b><span>Servicios realizados</span></div><div><b>4,9<small> ★</small></b><span>78 opiniones en Google</span></div><div><b>24/7</b><span>Monitoreo GPS</span></div></div>
+    <div class="revs"><figure class="rev"><div class="stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg></div><blockquote>“Quiero destacar el excelente servicio que recibimos al transportar nuestro carro de Bogotá a Cúcuta. Fueron muy profesionales desde el primer contacto, siempre nos mantuvieron informados durante todo el proceso y no tuvimos ningún tipo de complicación. Los precios fueron coherentes con lo solicitado y el cumplimiento fue impecable.”</blockquote><figcaption><b>Nicolás A.</b><span>Opinión en Google</span></figcaption></figure><figure class="rev"><div class="stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg></div><blockquote>“Excelente servicio, el traslado fue rápido. Me gustó mucho el trato con amabilidad e interés por ayudar al traslado del vehículo. Mi carro llegó perfecto y manejan muy buenos precios. Súper recomendado.”</blockquote><figcaption><b>Zurid A.</b><span>Opinión en Google</span></figcaption></figure><figure class="rev"><div class="stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg></div><blockquote>“Excelente trabajo. Me trajeron un carro desde Manizales a Bogotá sin ningún problema y con tiempos óptimos de entrega. Sin duda alguna los volveré a llamar.”</blockquote><figcaption><b>José Andrés C.</b><span>Opinión en Google</span></figcaption></figure><figure class="rev"><div class="stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg></div><blockquote>“Muy buen servicio, don Marlon muy amable. Recomendado.”</blockquote><figcaption><b>Cristian T.</b><span>Opinión en Google</span></figcaption></figure><figure class="rev"><div class="stars" role="img" aria-label="5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 17l-5.8 3.3 1.4-6.4L2.7 9.5l6.5-.7z" fill="currentColor"/></svg></div><blockquote>“Muy contento con su servicio, monitoreo constante. 100% lo recomiendo, son responsables e incluso envié una encomienda adentro del vehículo y llegó completo. Son personas de confiar.”</blockquote><figcaption><b>Cliente en Google</b><span>Opinión en Google</span></figcaption></figure></div>
+  </div>
+</section>
+
+<style>
 .cons{background:var(--panel)}
 .cons .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:start}
 .art h3{font-size:24px;font-weight:400;font-style:italic;margin-top:30px}
@@ -532,8 +563,7 @@ footer .redes a{color:#3a3f48;border-color:rgba(15,21,30,.2)}
         <li><div><b>Busca opiniones</b><span>Lee comentarios de otros clientes y fíjate si las quejas se repiten.</span></div></li>
         <li><div><b>Pide recomendaciones</b><span>Pregunta a familiares, amigos o compañeros qué empresa usaron y cómo les fue.</span></div></li>
         <li><div><b>Revisa su experiencia</b><span>Verifica que la empresa tenga trayectoria y los permisos para transportar vehículos.</span></div></li>
-        <li><div><b>Compara cotizaciones</b><span>Pide precio a varias empresas y revisa qué incluye: seguro, fecha de entrega y cobros adicionales.</span></div></li>
-        <li><div><b>Confirma el seguro</b><span>Asegúrate de que el viaje quede cubierto ante cualquier imprevisto.</span></div></li>
+        <li><div><b>Compara cotizaciones</b><span>Pide precio a varias empresas y pregunta la fecha de recogida, la fecha de entrega, cuántos días dura el recorrido y si hay cobros adicionales.</span></div></li>
       </ol>
     </aside>
   </div>
@@ -575,7 +605,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(0,0,0,.12);padding-top:
     <div><img src="img/logo.webp" alt="Cargoya" loading="lazy"><div class="redes"><a data-red="instagram" target="_blank" rel="noopener" aria-label="Instagram de Cargoya" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a><a data-red="facebook" target="_blank" rel="noopener" aria-label="Facebook de Cargoya" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z"/></svg></a><a data-red="tiktok" target="_blank" rel="noopener" aria-label="TikTok de Cargoya" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.3 2.3 1.6 3.7 3.9 3.9v2.6c-1.3.1-2.6-.3-3.8-1v6.3c0 4.6-4.9 6.9-8.4 4.4-2.6-1.9-2.8-5.8-.4-8 1.1-1 2.6-1.5 4.1-1.4v2.7c-.6-.1-1.3 0-1.9.3-1.6.8-1.6 3.1-.1 4 1.5 1 3.6-.1 3.6-2V3z"/></svg></a></div></div>
     <nav aria-label="Pie de página"><a href="#transportamos">Qué transportamos</a><a href="#pasos">Cómo funciona</a><a href="#cotizar">Cotizar</a><a href="#trabajos">Trabajos</a></nav>
     <nav aria-label="Contacto"><a href="https://wa.me/573157615310" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+573157615310">315 761 5310</a><a href="https://maps.app.goo.gl/sCXQrMCk9orZWT1W7" target="_blank" rel="noopener">Ubicación</a></nav>
-    <div class="legal"><span>© <span id="yr"></span> Cargoya · Transporte de vehículos a nivel nacional</span><span>Fontibón, Bogotá, Colombia</span><span class="sic">Protección al consumidor: Superintendencia de Industria y Comercio · <a href="https://www.sic.gov.co" target="_blank" rel="noopener">www.sic.gov.co</a></span></div>
+    <div class="legal"><span>© <span id="yr"></span> Cargoya · Transporte de vehículos a nivel nacional</span><span>Fontibón, Bogotá, Colombia</span><a class="mt" href="https://www.mintransporte.gov.co" target="_blank" rel="noopener"><img src="img/mintransporte.webp" alt="" width="44" height="44" loading="lazy"><span>Habilitada por el<br>Ministerio de Transporte</span></a><span class="sic">Protección al consumidor: Superintendencia de Industria y Comercio · <a href="https://www.sic.gov.co" target="_blank" rel="noopener">www.sic.gov.co</a></span></div>
   </div>
 </footer>
 <style id="tema-claro">
@@ -621,6 +651,9 @@ footer a{color:#fff}
 footer .legal{border-top-color:rgba(255,255,255,.14);color:#9aa3b2}
 footer .redes a{color:#fff;border-color:rgba(255,255,255,.25)}
 footer .sic{flex-basis:100%;font-size:13px}
+footer .mt{flex-basis:100%;display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-size:13.5px;line-height:1.35}
+footer .mt img{width:44px;height:44px}
+footer .mt:hover span{text-decoration:underline}
 footer .sic a{text-decoration:underline}
 @media (max-width:700px){footer{padding-bottom:96px}}
 </style>
